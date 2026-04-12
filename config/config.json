@@ -1,0 +1,23 @@
+﻿{
+  "development": {
+    "username": "energy_bot",
+    "password": "qwer1122",
+    "database": "trx_energy",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "energy_bot",
+    "password": "qwer1122",
+    "database": "trx_energy",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "energy_bot",
+    "password": "qwer1122",
+    "database": "trx_energy",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}

@@ -1,0 +1,15 @@
+2026/04/12-15:07:42.048 794 Reusing MANIFEST C:\Users\Administrator\trx-energy-bot\edge-profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/04/12-15:07:42.049 794 Recovering log #81
+2026/04/12-15:07:42.050 794 Reusing old log C:\Users\Administrator\trx-energy-bot\edge-profile\Default\EdgeCoupons/coupons_data.db/000081.log 
+2026/04/12-15:07:42.778 c34 Level-0 table #85: started
+2026/04/12-15:07:42.802 c34 Level-0 table #85: 682208 bytes OK
+2026/04/12-15:07:42.803 c34 Delete type=0 #81
+2026/04/12-15:07:42.804 c34 Compacting 4@0 + 1@1 files
+2026/04/12-15:07:42.848 c34 Generated table #86@0: 3 keys, 682208 bytes
+2026/04/12-15:07:42.848 c34 Compacted 4@0 + 1@1 files => 682208 bytes
+2026/04/12-15:07:42.849 c34 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/12-15:07:42.850 c34 Delete type=2 #73
+2026/04/12-15:07:42.850 c34 Delete type=2 #76
+2026/04/12-15:07:42.850 c34 Delete type=2 #79
+2026/04/12-15:07:42.850 c34 Delete type=2 #82
+2026/04/12-15:07:42.850 c34 Delete type=2 #85

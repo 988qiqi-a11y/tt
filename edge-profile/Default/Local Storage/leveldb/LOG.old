@@ -1,0 +1,4 @@
+2026/04/12-14:47:07.845 d10 Reusing MANIFEST C:\Users\Administrator\trx-energy-bot\edge-profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/12-14:47:07.870 d10 Recovering log #16
+2026/04/12-14:47:07.872 d10 (ignoring error) C:\Users\Administrator\trx-energy-bot\edge-profile\Default\Local Storage\leveldb/000016.log: dropping 593 bytes; Corruption: missing start of fragmented record(2)
+2026/04/12-14:47:07.875 d10 Reusing old log C:\Users\Administrator\trx-energy-bot\edge-profile\Default\Local Storage\leveldb/000016.log 
